@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SettingsActivity">
+
+    <!-- SCROLL CONTENT -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomMenuLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <FrameLayout
+                android:id="@+id/frameLayout"
+                android:layout_width="0dp"
+                android:layout_height="107dp"
+                android:background="#6DC17C57"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/tvSettings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:text="Settings"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#AD2E0D"
+                app:layout_constraintTop_toTopOf="@id/frameLayout"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <ImageButton
+                android:id="@+id/imageButton5"
+                android:layout_width="91dp"
+                android:layout_height="88dp"
+                android:layout_marginTop="32dp"
+                android:backgroundTint="@android:color/transparent"
+                android:scaleType="fitCenter"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.05"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/frameLayout"
+                app:srcCompat="@drawable/profile" />
+
+            <EditText
+                android:id="@+id/etUsername"
+                android:layout_width="347dp"
+                android:layout_height="46dp"
+                android:layout_marginTop="10dp"
+                android:hint="Enter your name"
+                android:textSize="20sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageButton5" />
+
+            <Button
+                android:id="@+id/btnSaveName"
+                android:layout_width="165dp"
+                android:layout_height="66dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#893C22"
+                android:text="Save name"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.128"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/etUsername" />
+
+            <ImageButton
+                android:id="@+id/imageButton9"
+                android:layout_width="87dp"
+                android:layout_height="87dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="55dp"
+                android:backgroundTint="@android:color/transparent"
+                android:scaleType="fitCenter"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnSaveName"
+                app:srcCompat="@drawable/not" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchNotifications"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="36dp"
+                android:layout_marginTop="20dp"
+                android:text="Enable notifications"
+                android:textSize="20sp"
+                app:layout_constraintStart_toEndOf="@id/imageButton9"
+                app:layout_constraintTop_toTopOf="@id/imageButton9" />
+
+            <ImageButton
+                android:id="@+id/imageButton11"
+                android:layout_width="86dp"
+                android:layout_height="95dp"
+                android:layout_marginStart="32dp"
+                android:layout_marginTop="65dp"
+                android:backgroundTint="@android:color/transparent"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imageButton9"
+                app:srcCompat="@drawable/dark_mode" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchDarkMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="36dp"
+                android:layout_marginTop="28dp"
+                android:text="Dark mode"
+                android:textSize="20sp"
+                app:layout_constraintStart_toEndOf="@id/imageButton11"
+                app:layout_constraintTop_toTopOf="@id/imageButton11" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <!-- BOTTOM MENU -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottomMenuLayout"
+        android:layout_width="412dp"
+        android:layout_height="61dp"
+        android:background="@drawable/menu_rounded"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageButton
+            android:id="@+id/homeMenu"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="40dp"
+            android:backgroundTint="#00FFFFFF"
+            android:padding="3dp"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/home" />
+
+        <ImageButton
+            android:id="@+id/addMenu"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="36dp"
+            android:backgroundTint="#00FFFFFF"
+            android:padding="1dp"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/homeMenu"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/add" />
+
+        <ImageButton
+            android:id="@+id/calendarMenu"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="36dp"
+            android:backgroundTint="#00FFFFFF"
+            android:padding="5dp"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/addMenu"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/calendar" />
+
+        <ImageButton
+            android:id="@+id/setMenu"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="40dp"
+            android:backgroundTint="#00FFFFFF"
+            android:padding="5dp"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/calendarMenu"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/settings" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
